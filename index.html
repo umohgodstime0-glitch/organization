@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quantum Quiz - Futuristic Learning Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Exo:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <div class="logo-icon">⚡</div>
+            <div class="logo-text">Quantum Quiz</div>
+        </div>
+        <nav class="nav-links">
+            <a href="#" class="nav-link active" data-page="dashboard">Dashboard</a>
+            <a href="#" class="nav-link" data-page="quizzes">Quizzes</a>
+            <a href="#" class="nav-link" data-page="focus">Focus Mode</a>
+            <a href="#" class="nav-link" data-page="leaderboard">Leaderboard</a>
+            <a href="#" class="nav-link" data-page="analytics">Analytics</a>
+        </nav>
+        <div class="user-profile">
+            <div class="avatar">U</div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-section">
+                <div class="sidebar-title">Navigation</div>
+                <div class="sidebar-item active" data-page="dashboard">
+                    <div class="sidebar-icon">🏠</div>
+                    <span>Dashboard</span>
+                </div>
+                <div class="sidebar-item" data-page="quizzes">
+                    <div class="sidebar-icon">📚</div>
+                    <span>Quizzes</span>
+                </div>
+                <div class="sidebar-item" data-page="focus">
+                    <div class="sidebar-icon">🎯</div>
+                    <span>Focus Mode</span>
+                </div>
+                <div class="sidebar-item" data-page="leaderboard">
+                    <div class="sidebar-icon">🏆</div>
+                    <span>Leaderboard</span>
+                </div>
+                <div class="sidebar-item" data-page="analytics">
+                    <div class="sidebar-icon">📊</div>
+                    <span>Analytics</span>
+                </div>
+            </div>
+
+            <div class="sidebar-section">
+                <div class="sidebar-title">Quick Stats</div>
+                <div class="sidebar-item">
+                    <div class="sidebar-icon">✅</div>
+                    <span>Completed: 24</span>
+                </div>
+                <div class="sidebar-item">
+                    <div class="sidebar-icon">⭐</div>
+                    <span>Best Score: 98%</span>
+                </div>
+                <div class="sidebar-item">
+                    <div class="sidebar-icon">⏱️</div>
+                    <span>Time: 2h 34m</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Dashboard Page -->
+            <div id="dashboard" class="page active">
+                <div class="content-header">
+                    <h1 class="page-title">Welcome Back, Quantum Learner!</h1>
+                    <button class="btn btn-primary">
+                        <span>Start New Quiz</span>
+                        <span>🚀</span>
+                    </button>
+                </div>
+
+                <!-- Quiz Grid -->
+                <div class="quiz-grid">
+                    <div class="quiz-card">
+                        <div class="card-header">
+                            <h3 class="card-title">JavaScript Fundamentals</h3>
+                            <span class="difficulty difficulty-easy">Easy</span>
+                        </div>
+                        <div class="progress-container">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 75%;"></div>
+                            </div>
+                            <div class="progress-text">
+                                <span>15/20 Questions</span>
+                                <span>75%</span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <span class="text-dim">Last played: 2 days ago</span>
+                            <button class="btn btn-outline">Continue</button>
+                        </div>
+                    </div>
+
+                    <div class="quiz-card">
+                        <div class="card-header">
+                            <h3 class="card-title">React Advanced Patterns</h3>
+                            <span class="difficulty difficulty-medium">Medium</span>
+                        </div>
+                        <div class="progress-container">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 45%;"></div>
+                            </div>
+                            <div class="progress-text">
+                                <span>9/20 Questions</span>
+                                <span>45%</span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <span class="text-dim">Last played: 1 week ago</span>
+                            <button class="btn btn-outline">Continue</button>
+                        </div>
+                    </div>
+
+                    <div class="quiz-card">
+                        <div class="card-header">
+                            <h3 class="card-title">Data Structures & Algorithms</h3>
+                            <span class="difficulty difficulty-hard">Hard</span>
+                        </div>
+                        <div class="progress-container">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 0%;"></div>
+                            </div>
+                            <div class="progress-text">
+                                <span>0/25 Questions</span>
+                                <span>0%</span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <span class="text-dim">Not started</span>
+                            <button class="btn btn-primary">Start</button>
+                        </div>
+                    </div>
+
+                    <div class="quiz-card">
+                        <div class="card-header">
+                            <h3 class="card-title">CSS Grid & Flexbox</h3>
+                            <span class="difficulty difficulty-easy">Easy</span>
+                        </div>
+                        <div class="progress-container">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 100%;"></div>
+                            </div>
+                            <div class="progress-text">
+                                <span>20/20 Questions</span>
+                                <span>100%</span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <span class="text-dim">Completed: 95%</span>
+                            <button class="btn btn-outline">Review</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quiz Page -->
+            <div id="quiz" class="page">
+                <div class="quiz-container">
+                    <div class="quiz-header">
+                        <h2 class="quiz-title">JavaScript Fundamentals</h2>
+                        <div class="timer">
+                            <span>⏱️</span>
+                            <span>15:42</span>
+                        </div>
+                    </div>
+
+                    <div class="question-container">
+                        <p class="question-text">What is the correct way to declare a variable in JavaScript that can be reassigned?</p>
+                        <div class="options-container">
+                            <div class="option">const myVar = 'value';</div>
+                            <div class="option selected">let myVar = 'value';</div>
+                            <div class="option">var myVar = 'value';</div>
+                            <div class="option">static myVar = 'value';</div>
+                        </div>
+                    </div>
+
+                    <div class="quiz-controls">
+                        <button class="btn btn-outline">Previous</button>
+                        <div class="question-counter">Question 3 of 20</div>
+                        <button class="btn btn-primary">Next</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Focus Mode Page -->
+            <div id="focus" class="page">
+                <div class="focus-container">
+                    <h2 class="focus-title">Focus Mode Activated</h2>
+                    <div class="timer-circle">
+                        <svg class="timer-svg" viewBox="0 0 100 100">
+                            <circle class="timer-bg" cx="50" cy="50" r="45"></circle>
+                            <circle class="timer-progress" cx="50" cy="50" r="45"></circle>
+                        </svg>
+                        <div class="timer-text">
+                            <div class="timer-display">25:00</div>
+                            <div class="timer-label">Focus Session</div>
+                        </div>
+                    </div>
+                    <div class="focus-controls">
+                        <button class="btn btn-primary">Start Session</button>
+                        <button class="btn btn-outline">Customize Timer</button>
+                    </div>
+                    <blockquote class="focus-quote">
+                        "The only way to do great work is to love what you do." - Steve Jobs
+                    </blockquote>
+                </div>
+            </div>
+
+            <!-- Results Page -->
+            <div id="results" class="page">
+                <div class="results-container">
+                    <div class="results-header">
+                        <h2>Quiz Complete!</h2>
+                        <div class="score-circle">
+                            <svg class="score-svg" viewBox="0 0 100 100">
+                                <circle class="score-bg" cx="50" cy="50" r="45"></circle>
+                                <circle class="score-progress" cx="50" cy="50" r="45"></circle>
+                            </svg>
+                            <div class="score-text">
+                                <div class="score-value">85%</div>
+                                <div class="score-label">Your Score</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="results-details">
+                        <div class="result-card">
+                            <div class="result-value">17/20</div>
+                            <div class="result-label">Correct Answers</div>
+                        </div>
+                        <div class="result-card">
+                            <div class="result-value">12:34</div>
+                            <div class="result-label">Time Taken</div>
+                        </div>
+                        <div class="result-card">
+                            <div class="result-value">2nd</div>
+                            <div class="result-label">Your Rank</div>
+                        </div>
+                        <div class="result-card">
+                            <div class="result-value">+150</div>
+                            <div class="result-label">Points Earned</div>
+                        </div>
+                    </div>
+
+                    <div class="results-actions">
+                        <button class="btn btn-outline">Review Answers</button>
+                        <button class="btn btn-primary">Take Another Quiz</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Leaderboard Page -->
+            <div id="leaderboard" class="page">
+                <div class="content-header">
+                    <h1 class="page-title">Global Leaderboard</h1>
+                </div>
+
+                <div class="leaderboard-container">
+                    <div class="leaderboard-list">
+                        <div class="leaderboard-item">
+                            <div class="rank rank-1">1</div>
+                            <div class="user-info">
+                                <div class="user-avatar">A</div>
+                                <div>
+                                    <div class="user-name">Alex Chen</div>
+                                    <div class="text-dim">Level 42</div>
+                                </div>
+                            </div>
+                            <div class="user-score">2,847</div>
+                        </div>
+
+                        <div class="leaderboard-item">
+                            <div class="rank rank-2">2</div>
+                            <div class="user-info">
+                                <div class="user-avatar">S</div>
+                                <div>
+                                    <div class="user-name">Sarah Johnson</div>
+                                    <div class="text-dim">Level 39</div>
+                                </div>
+                            </div>
+                            <div class="user-score">2,723</div>
+                        </div>
+
+                        <div class="leaderboard-item">
+                            <div class="rank rank-3">3</div>
+                            <div class="user-info">
+                                <div class="user-avatar">M</div>
+                                <div>
+                                    <div class="user-name">Mike Rodriguez</div>
+                                    <div class="text-dim">Level 37</div>
+                                </div>
+                            </div>
+                            <div class="user-score">2,654</div>
+                        </div>
+
+                        <div class="leaderboard-item">
+                            <div class="rank">4</div>
+                            <div class="user-info">
+                                <div class="user-avatar">E</div>
+                                <div>
+                                    <div class="user-name">Emma Wilson</div>
+                                    <div class="text-dim">Level 35</div>
+                                </div>
+                            </div>
+                            <div class="user-score">2,521</div>
+                        </div>
+
+                        <div class="leaderboard-item">
+                            <div class="rank">5</div>
+                            <div class="user-info">
+                                <div class="user-avatar">D</div>
+                                <div>
+                                    <div class="user-name">David Kim</div>
+                                    <div class="text-dim">Level 33</div>
+                                </div>
+                            </div>
+                            <div class="user-score">2,498</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Analytics Page -->
+            <div id="analytics" class="page">
+                <div class="content-header">
+                    <h1 class="page-title">Your Learning Analytics</h1>
+                </div>
+
+                <div class="analytics-container">
+                    <div class="analytics-grid">
+                        <div class="analytics-card">
+                            <h3 class="analytics-title">Performance by Subject</h3>
+                            <div class="bar-chart">
+                                <div class="bar-item">
+                                    <div class="bar-label">JavaScript</div>
+                                    <div class="bar-container">
+                                        <div class="bar-fill" style="width: 85%;"></div>
+                                    </div>
+                                    <div class="bar-value">85%</div>
+                                </div>
+                                <div class="bar-item">
+                                    <div class="bar-label">React</div>
+                                    <div class="bar-container">
+                                        <div class="bar-fill" style="width: 78%;"></div>
+                                    </div>
+                                    <div class="bar-value">78%</div>
+                                </div>
+                                <div class="bar-item">
+                                    <div class="bar-label">CSS</div>
+                                    <div class="bar-container">
+                                        <div class="bar-fill" style="width: 92%;"></div>
+                                    </div>
+                                    <div class="bar-value">92%</div>
+                                </div>
+                                <div class="bar-item">
+                                    <div class="bar-label">Algorithms</div>
+                                    <div class="bar-container">
+                                        <div class="bar-fill" style="width: 67%;"></div>
+                                    </div>
+                                    <div class="bar-value">67%</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="analytics-card">
+                            <h3 class="analytics-title">Study Time This Week</h3>
+                            <div class="bar-chart">
+                                <div class="bar-item">
+                                    <div class="bar-label">Mon</div>
+                                    <div class="bar-container">
+                                        <div class="bar-fill" style="width: 60%;"></div>
+                                    </div>
+                                    <div class="bar-value">1.5h</div>
+                                </div>
+                                <div class="bar-item">
+                                    <div class="bar-label">Tue</div>
+                                    <div class="bar-container">
+                                        <div class="bar-fill" style="width: 80%;"></div>
+                                    </div>
+                                    <div class="bar-value">2h</div>
+                                </div>
+                                <div class="bar-item">
+                                    <div class="bar-label">Wed</div>
+                                    <div class="bar-container">
+                                        <div class="bar-fill" style="width: 40%;"></div>
+                                    </div>
+                                    <div class="bar-value">1h</div>
+                                </div>
+                                <div class="bar-item">
+                                    <div class="bar-label">Thu</div>
+                                    <div class="bar-container">
+                                        <div class="bar-fill" style="width: 90%;"></div>
+                                    </div>
+                                    <div class="bar-value">2.25h</div>
+                                </div>
+                                <div class="bar-item">
+                                    <div class="bar-label">Fri</div>
+                                    <div class="bar-container">
+                                        <div class="bar-fill" style="width: 70%;"></div>
+                                    </div>
+                                    <div class="bar-value">1.75h</div>
+                                </div>
+                                <div class="bar-item">
+                                    <div class="bar-label">Sat</div>
+                                    <div class="bar-container">
+                                        <div class="bar-fill" style="width: 50%;"></div>
+                                    </div>
+                                    <div class="bar-value">1.25h</div>
+                                </div>
+                                <div class="bar-item">
+                                    <div class="bar-label">Sun</div>
+                                    <div class="bar-container">
+                                        <div class="bar-fill" style="width: 30%;"></div>
+                                    </div>
+                                    <div class="bar-value">0.75h</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal" id="settings-modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <h3 class="modal-title">Settings</h3>
+            <p>Settings panel content would go here...</p>
+        </div>
+    </div>
+
+    <!-- Hint Bubble -->
+    <div class="hint-bubble" id="hint-bubble">
+        <p>💡 Pro tip: Focus mode helps you study without distractions!</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
